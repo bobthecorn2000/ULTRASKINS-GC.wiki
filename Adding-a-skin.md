@@ -3,7 +3,7 @@ if your choosing to add skins manually, you can locate the global folder at `%ap
 make sure when you set up the skin folder you are creating a new folder and adding you skins into the root of that
 your path will look something along the lines of `%appdata%\bobthecorn2000\ULTRAKILL\ultraskinsGC-V2\GlobalSkins\coolskin\ArmV2_Diffuse.png`
 
-# The New Way (Thunderstore Direct download)
+# The New Way (Thunderstore Direct Download)
 developers that choose to include the "Metadata.GCMD" file in the root of their skin pack will be automatically detected by ultraskins and given an option in the menu, Skins tied to the current mod manager profile will appear in green in the menu, they should work out of the box
 ![2023EE~1](https://github.com/user-attachments/assets/e7f099f0-85f0-476c-8a65-1e39bb18b218)
 ## Legacy Skins from Thunderstore
