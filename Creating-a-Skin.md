@@ -32,7 +32,7 @@ you can see how to set one up in its chapter in the docs,
 
 
 
-## Editing a Texture
+# Editing a Texture
 Once your project folder is created add one of the textures in your new folder into a photo editor of your choice, for this I'm using Photoshop but gimp or paint.net should work just as well.
 
 ![image](https://github.com/user-attachments/assets/cf1f0953-e29b-467a-bcb0-ffcca317e907) 
