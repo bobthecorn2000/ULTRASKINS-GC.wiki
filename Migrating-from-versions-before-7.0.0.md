@@ -6,6 +6,7 @@ to bring your older skins over there are a few important notes
 2. migration can only happen once per skin set
 3. the OG-SKINS folder can not be migrated
 4. migration does not delete your old skins, they remain in the original ultraskins folder
+5. Pack skins (skins with subfolders) do not support being migrated however will appear to successfully migrate in the menu, they will need to be moved manually
 
 that being said
 lets get started
