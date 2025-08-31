@@ -44,6 +44,9 @@ IconOveride is a string that will be used to override the image used for the ico
 # Pack.GCMD
 this file is used to set up MultiPacks, Aka a folder with multiple skins inside it
 it supports the following fields 
+
+NOTE: thunderstore direct download is not supported with MultiPacks due to an issue with r2modman. This is not something I can fix
+
 ### PackName
 PackName is a REQUIRED string that names your pack of skins 
 
