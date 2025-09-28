@@ -55,7 +55,7 @@ PackName is a REQUIRED string that names your pack of skins
 ### SubDirectories
 SubDirectories is a REQUIRED String array it is the names of each folder in your mod you want ultraskins to recognize as a skin
 
--   "SubDirectories": ["Folder1","Folder2,Folder3"]
+-   "SubDirectories": ["Folder1","Folder2","Folder3"]
 
 ## Example 
 ```
